@@ -2,8 +2,8 @@
     "USD_NOK": {
         "from_currency": "USD",
         "to_currency": "NOK",
-        "exchange_rate": "9.8902",
-        "last_refreshed": "2026-12-08 06:21:08",
+        "exchange_rate": "9.8617",
+        "last_refreshed": "2026-12-08 19:20:41",
         "time_zone": "UTC"
     }
 }
